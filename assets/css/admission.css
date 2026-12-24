@@ -1,0 +1,406 @@
+/* procedure for admission section start */
+.gdc-admission-procedure-section {
+  background-color: #f8fafc;
+  color: #1f3a5f;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  line-height: 1.6;
+  padding-bottom: 30px;
+}
+
+/* --- HERO SECTION --- */
+.gdc-admission-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  padding: 100px 5% 140px;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.gdc-admission-hero::after {
+  content: "";
+  position: absolute;
+  bottom: -50px;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: #f8fafc;
+  clip-path: polygon(0 50%, 100% 0, 100% 100%, 0% 100%);
+}
+
+.gdc-admission-hero h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(35px, 6vw, 60px);
+  margin: 0 0 20px;
+  animation: gdc-fade-up 0.8s ease-out;
+}
+
+.gdc-admission-hero h1 span {
+  color: #e11d1d;
+}
+
+/* --- MAIN CONTAINER --- */
+.gdc-admission-container {
+  max-width: 1200px;
+  margin: -60px auto 0;
+  padding: 0 20px;
+  position: relative;
+  z-index: 10;
+}
+
+/* --- CARD STYLING --- */
+.gdc-admission-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 40px;
+  border: 1px solid rgba(225, 29, 72, 0.05);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: gdc-fade-up 1s ease-out both;
+}
+
+.gdc-admission-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border-color: #e11d48;
+}
+
+.gdc-admission-card h2 {
+  font-family: "Outfit", sans-serif;
+  color: #1f3a5f;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 0 0 25px 0;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 15px;
+  font-size: 22px;
+}
+
+.gdc-admission-card h2 i {
+  color: #e11d1d;
+}
+
+.gdc-admission-text {
+  color: #1f3a5f;
+  text-align: justify;
+}
+
+/* --- ATTENDANCE BOXES --- */
+.gdc-attendance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.gdc-stat-box {
+  background: #fff1f2;
+  padding: 25px;
+  border-radius: 20px;
+  border-left: 5px solid #e11d48;
+  transition: all 0.4s ease;
+}
+
+.gdc-stat-box:hover {
+  background: #ffffff;
+  border-color: #c9a13e;
+}
+
+.gdc-stat-box h3 {
+  margin: 0 0 10px;
+  color: #e51a1a;
+  font-size: 20px;
+}
+
+/* --- RAGGING WARNING --- */
+.gdc-ragging-panel {
+  background: #fef2f2;
+  border: 2px dashed #cf1b1b;
+  padding: 40px;
+  border-radius: 24px;
+}
+
+.gdc-ragging-panel h2 {
+  color: #b91c1c;
+  border-bottom-color: #fecaca;
+}
+
+.gdc-ragging-panel h2 i {
+  color: #b91c1c;
+}
+
+.gdc-court-order {
+  background: #1f3a5f;
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  margin-top: 25px;
+  border-left: 8px solid #ecbf4f;
+  font-style: italic;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes gdc-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- MOBILE RESPONSIVE --- */
+@media (max-width: 768px) {
+  .gdc-admission-hero {
+    padding: 80px 5% 100px;
+  }
+  .gdc-admission-card {
+    padding: 25px;
+  }
+  .gdc-admission-card h2 {
+    font-size: 22px;
+  }
+}
+
+/* procedure for admission section end */
+
+/* rules for admission section start */
+.adm-rules-section {
+  background-color: #f1f5f9;
+  padding: 30px 20px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #1f3a5f;
+}
+
+.adm-rules-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.adm-rules-main-title {
+  font-size: clamp(28px, 5vw, 45px);
+  text-align: center;
+  color: #1f3a5f;
+  margin: 0 0 50px 0;
+}
+
+.adm-rules-main-title span {
+  color: #ec2323;
+}
+
+/* --- FEE SECTION --- */
+.adm-rules-fee-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.adm-rules-fee-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border-top: 5px solid #f0c351;
+  animation: adm-rules-slideInLeft 0.8s ease-out;
+}
+
+.adm-rules-fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.adm-rules-fee-table th {
+  text-align: left;
+  color: #64748b;
+  font-size: 14px;
+  padding-bottom: 10px;
+}
+
+.adm-rules-fee-table td {
+  padding: 15px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-weight: 600;
+}
+
+.adm-rules-fee-table .adm-rules-amount {
+  color: #ef1414;
+  text-align: right;
+}
+
+/* --- CONTENT CARDS --- */
+.adm-rules-info-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid transparent;
+  animation: adm-rules-fadeInUp 1s ease-out both;
+}
+
+.adm-rules-info-card:hover {
+  transform: translateY(-8px);
+  border-color: #f12121;
+  box-shadow: 0 20px 40px rgba(225, 29, 72, 0.08);
+}
+
+.adm-rules-info-card h2 {
+  font-family: "Outfit", sans-serif;
+  margin: 0 0 25px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #0f172a;
+}
+
+.adm-rules-info-card h2 i {
+  color: #ed2424;
+  font-size: 34px;
+}
+
+.adm-rules-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.adm-rules-list li {
+  margin-bottom: 15px;
+}
+
+/* --- HIGHLIGHT BOX --- */
+.adm-rules-highlight-box {
+  background: #1f3a5f;
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  margin-top: 25px;
+  border-right: 6px solid #ecbf4f;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes adm-rules-slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes adm-rules-fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- MOBILE RESPONSIVE --- */
+@media (max-width: 992px) {
+  .adm-rules-fee-grid {
+    grid-template-columns: 1fr;
+  }
+  .adm-rules-info-card {
+    padding: 25px;
+  }
+  .adm-rules-section {
+    padding: 40px 15px;
+  }
+}
+
+/* rules for admission section end */
+/* =========================
+   ATTENDANCE BOX MOBILE FIX
+========================= */
+
+@media (max-width:768px){
+
+  .gdc-attendance-grid{
+
+    grid-template-columns:1fr;
+
+    gap:20px;
+
+  }
+
+  .gdc-stat-box{
+
+    width:100%;
+
+    padding:22px 18px;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+  }
+
+  .gdc-stat-box h3{
+
+    font-size:28px;
+
+    line-height:1.3;
+
+    margin-bottom:14px;
+
+    word-break:break-word;
+
+  }
+
+  .gdc-stat-box{
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    text-align:left;
+
+    word-break:break-word;
+
+  }
+
+}
+
+/* EXTRA SMALL DEVICES */
+
+@media (max-width:480px){
+
+  .gdc-admission-container{
+
+    padding:0 14px;
+
+  }
+
+  .gdc-admission-card{
+
+    padding:22px 16px;
+
+    border-radius:20px;
+
+  }
+
+  .gdc-stat-box{
+
+    padding:20px 16px;
+
+  }
+
+  .gdc-stat-box h3{
+
+    font-size:22px;
+
+  }
+
+}

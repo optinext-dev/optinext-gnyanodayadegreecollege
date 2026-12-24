@@ -1,0 +1,405 @@
+/* hero section start */
+.gdc-contact-hr-wrapper {
+  padding: 80px 5%;
+  background: #f8fafc;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #1e293b;
+}
+
+.gdc-contact-hr-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Section */
+.gdc-contact-hr-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.gdc-contact-hr-header h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(32px, 5vw, 48px);
+  color: #1f3a5f;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+.gdc-contact-hr-header p {
+  font-size: 18px;
+  color: #64748b;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Contact Cards Grid */
+.gdc-contact-hr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.gdc-contact-hr-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 30px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.gdc-contact-hr-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(17, 75, 121, 0.1);
+  border-color: #1f3a5f;
+}
+
+.gdc-contact-hr-icon {
+  width: 70px;
+  height: 70px;
+  background: rgba(17, 75, 121, 0.05);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #1f3a5f;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.gdc-contact-hr-card:hover .gdc-contact-hr-icon {
+  background: #1f3a5f;
+  color: #ffffff;
+}
+
+.gdc-contact-hr-card h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #1f3a5f;
+}
+
+.gdc-contact-hr-card p,
+.gdc-contact-hr-card a {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #475569;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+/* Special Links Styling */
+.gdc-contact-hr-link {
+  margin-top: 15px;
+  font-weight: 700;
+  color: #e32b31 !important; /* Brand Red */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.gdc-contact-hr-link:hover {
+  gap: 12px;
+  text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .gdc-contact-hr-wrapper {
+    padding: 60px 20px;
+  }
+  .gdc-contact-hr-card {
+    padding: 30px 20px;
+  }
+}
+
+/* hero section end */
+
+/* form section start  */
+
+.gdc-split-section {
+  padding: 100px 5%;
+  background: #f8fbff; /* Very Light Blue Base */
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #1e293b;
+  overflow: hidden;
+}
+
+.gdc-split-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: stretch;
+}
+
+/* Common Card Styling */
+.gdc-split-card {
+  background: #ffffff;
+  border-radius: 40px;
+  box-shadow: 0 30px 60px rgba(17, 75, 121, 0.08);
+  border: 1px solid #f0f5fa;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+/* Left Side: Contact Form */
+.gdc-split-form-card {
+  padding: 60px;
+}
+
+.gdc-split-form-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 40px 80px rgba(17, 75, 121, 0.12);
+  border-color: #1f3a5f; /* Navy Blue Accent */
+}
+
+.gdc-split-header {
+  margin-bottom: 50px;
+}
+
+.gdc-split-header h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(36px, 6vw, 50px);
+  color: #1f3a5f;
+  margin-bottom: 15px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.gdc-split-header p {
+  font-size: 17px;
+  color: #64748b;
+  max-width: 480px;
+}
+
+/* Form Inputs */
+.gdc-split-form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.gdc-split-form-group i {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.gdc-split-input {
+  width: 100%;
+  padding: 18px 20px 18px 55px;
+  background: #f8fbff;
+  border: 2px solid transparent;
+  border-radius: 18px;
+  font-size: 15px;
+  color: #1e293b;
+  transition: 0.3s;
+}
+
+.gdc-split-input:focus {
+  background: #ffffff;
+  border-color: #1f3a5f;
+  outline: none;
+  box-shadow: 0 10px 20px rgba(17, 75, 121, 0.05);
+}
+
+.gdc-split-input:focus + i {
+  color: #1f3a5f;
+}
+
+/* Message Textarea */
+.gdc-split-textarea {
+  resize: none;
+  height: 150px;
+  padding-top: 18px;
+}
+
+.gdc-split-form-group.message i {
+  top: 25px;
+  transform: none;
+}
+
+/* Submit Button */
+.gdc-split-submit-btn {
+  width: 100%;
+  padding: 20px;
+  background: #1f3a5f; /* Navy Blue */
+  color: #ffffff;
+  border: none;
+  border-radius: 18px;
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 15px 30px rgba(17, 75, 121, 0.2);
+}
+
+.gdc-split-submit-btn:hover {
+  background: #e32b31; /* Red Accent */
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(227, 43, 49, 0.3);
+}
+
+/* Right Side: Map Card */
+.gdc-split-map-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gdc-split-map-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  border: none;
+  position: relative;
+  z-index: 1;
+}
+
+/* Floating Location Card over Map */
+.gdc-split-location-float {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  transition: 0.3s;
+}
+
+.gdc-split-location-float:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-5px);
+}
+
+.gdc-split-loc-icon {
+  width: 50px;
+  height: 50px;
+  background: #ffd500; /* Gold Yellow */
+  color: #1f3a5f;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.gdc-split-loc-text p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f3a5f;
+}
+.gdc-split-loc-text span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+  .gdc-split-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .gdc-split-form-card {
+    padding: 40px;
+  }
+  .gdc-split-map-card iframe {
+    min-height: 400px;
+  }
+  .gdc-split-location-float {
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    text-align: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .gdc-split-section {
+    padding: 60px 20px;
+  }
+  .gdc-split-form-card {
+    border-radius: 30px;
+    padding: 30px 20px;
+  }
+  .gdc-split-header h1 {
+    font-size: 30px;
+  }
+  .gdc-split-submit-btn {
+    padding: 18px;
+  }
+  .gdc-split-map-card {
+    border-radius: 30px;
+  }
+}
+
+/* form section end */
+/* =========================
+   CONTACT CARD CENTER FIX
+========================= */
+
+@media (max-width:768px){
+
+  .gdc-contact-hr-grid{
+
+    grid-template-columns:1fr;
+
+    justify-items:center;
+
+    gap:25px;
+
+  }
+
+  .gdc-contact-hr-card{
+
+    width:100%;
+
+    max-width:340px;
+
+    margin:0 auto;
+
+    text-align:center;
+
+    align-items:center;
+
+  }
+
+  .gdc-contact-hr-card p,
+  .gdc-contact-hr-card a{
+
+    text-align:center;
+
+    width:100%;
+
+  }
+
+  .gdc-contact-hr-link{
+
+    justify-content:center;
+
+  }
+
+}

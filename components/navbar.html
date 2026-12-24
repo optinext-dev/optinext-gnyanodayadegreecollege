@@ -1,0 +1,141 @@
+<div class="custom-navbar-container_2025">
+  <div class="custom-navbar-inner_2025">
+   <div class="custom-navbar-logo_2025">
+  <a href="/index.html" class="custom-logo-wrapper_2025">
+    <img src="/assets/images/logo.webp" alt="logo" />
+
+    <div class="custom-college-title_2025">
+      GNYANODAYA DEGREE COLLEGE <br />
+      OF ARTS, SCIENCE & COMMERCE
+    </div>
+  </a>
+</div>
+    <div class="custom-navbar-links_2025">
+      <a href="/index.html">Home</a>
+      <a href="/about.html">About Us</a>
+      <div class="custom-navbar-dropdown_2025">
+        <span>Programs</span> <i class="fa-solid fa-circle-chevron-down"></i>
+        <div class="custom-dropdown-content_2025">
+      <a href="/programmes/under-graduates-courses.html">Under Graduate Courses</a>
+      <a href="/programmes/post-graduates-courses.html">Post Graduate Courses</a>
+      <a href="/programmes/llb.html">LLB</a>
+      
+
+        </div>
+      </div>
+      
+      <a href="/admission.html">Admissions</a>
+      <a href="/committes.html">Committees</a>
+       <a href="/infrastructure.html">Infrastructure</a>
+        <a href="/rules.html">Rules</a>
+      <a href="/gallery.html">Gallery</a>
+      <a href="/contact.html">Contact Us</a>
+      
+    </div>
+    <div
+      class="custom-navbar-toggle-icon_2025"
+      onclick="toggleMobileMenu_2025()"
+    >
+      ☰
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="custom-mobile-menu_2025" id="mobileMenu_2025">
+    <div class="custom-mobile-menu-header_2025">
+      <div class="custom-navbar-logo_2025">
+  <a href="/index.html" class="custom-logo-wrapper_2025">
+    <img src="/assets/images/logo.webp" alt="logo" />
+
+    <div class="custom-college-title_2025">
+      GNYANODAYA DEGREE COLLEGE <br />
+      OF ARTS, SCIENCE & COMMERCE
+    </div>
+  </a>
+</div>
+      <div class="custom-close-icon_2025" onclick="toggleMobileMenu_2025()">
+        ✖
+      </div>
+    </div>
+    <div class="custom-mobile-menu-links_2025">
+            <a href="/index.html">Home</a>
+      <a href="/about.html">About Us</a>
+      <div class="custom-mobile-dropdown_2025">
+        <span onclick="toggleMobileServiceDropdown_2025()"
+          >Programs <i class="fa-solid fa-circle-chevron-down"></i
+        ></span>
+        <div
+          class="custom-mobile-dropdown-links_2025"
+          id="mobileServiceDropdown_2025"
+        >
+         <a href="/programmes/under-graduates-courses.html">Under Graduate Courses</a>
+      <a href="/programmes/post-graduates-courses.html">Post Graduate Courses</a>
+      <a href="/programmes/llb.html">LLB</a>
+        </div>
+      </div>
+     <a href="/admission.html">Admissions</a>
+      <a href="/committes.html">Committees</a>
+       <a href="/infrastructure.html">Infrastructure</a>
+       <a href="/rules.html">Rules</a>
+      <a href="/gallery.html">Gallery</a>
+      <a href="/contact.html">Contact Us</a>
+    </div>
+    <div class="custom-mobile-contact_2025">
+      <p>
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRObB5oY7GbC14KcKt1DgN6UyYiPK6dstQ9iw&s"
+          alt="Phone"
+          style="width: 40px; height: 40px"
+        />
+       <a href="tel:+917841075879" style="text-decoration: none;">+91 7841075879</a>
+      </p>
+      <p>
+        <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe1dDobzCEMnG36oMUsdvHuwB0d-kXkrg_4g&s"
+        alt="Email" style="width: 40px; height: 40px" /
+        ><a href="mailto:gnyanodayadegreecollege5879@gmail.com"  style="text-decoration: none;">
+          gnyanodayadegreecollege5879@gmail.com
+        </a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+
+function toggleMobileMenu_2025(){
+
+  const menu =
+    document.getElementById(
+      "mobileMenu_2025"
+    );
+
+  menu.classList.toggle("active");
+
+  document.body.classList.toggle(
+    "menu-open"
+  );
+
+}
+
+/* MOBILE PROGRAM DROPDOWN */
+
+function toggleMobileServiceDropdown_2025(){
+
+  const dropdown =
+    document.getElementById(
+      "mobileServiceDropdown_2025"
+    );
+
+  const parent =
+    document.querySelector(
+      ".custom-mobile-dropdown_2025"
+    );
+
+  dropdown.classList.toggle("show");
+
+  parent.classList.toggle("active");
+
+}
+
+</script>

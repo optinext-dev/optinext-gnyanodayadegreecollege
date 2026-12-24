@@ -1,0 +1,142 @@
+/* Scoped Container */
+.infra-pg-wrapper {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8fafc;
+  padding-bottom: 100px;
+}
+
+/* Hero Section */
+.infra-pg-hero {
+  height: 55vh;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.infra-pg-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(1, 12, 65); /* Deep Red Theme Overly */
+}
+
+.infra-pg-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 20px;
+}
+.infra-pg-hero-content h3 {
+  font-size: 42px;
+}
+
+/* 2-Column Grid Specific CSS */
+.infra-pg-grid-2-col {
+  max-width: 1250px; /* Narrower width for 2-col balance */
+  margin: -80px auto 0;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Strictly 2 columns */
+  gap: 40px;
+  position: relative;
+}
+
+/* Card Styling */
+.infra-pg-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  opacity: 0;
+  animation: infraSlideUp 0.8s ease forwards;
+  animation-delay: calc(var(--card-order) * 0.2s);
+}
+
+.infra-pg-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 30px 60px rgba(127, 29, 29, 0.15);
+}
+
+.infra-pg-img-box {
+  position: relative;
+  height: 280px; /* Taller images for 2-col layout */
+  overflow: hidden;
+}
+
+.infra-pg-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.infra-pg-card:hover .infra-pg-img-box img {
+  transform: scale(1.1);
+}
+
+.infra-pg-tag {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #facc15;
+  color: #1f3a5f;
+  padding: 6px 18px;
+  font-weight: 700;
+  border-radius: 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.infra-pg-info {
+  padding: 35px;
+}
+
+.infra-pg-info h3 {
+  color: #1f3a5f;
+  margin-bottom: 18px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.infra-pg-info p {
+  color: #000000;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Animations */
+@keyframes infraSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Logic */
+@media (max-width: 900px) {
+  .infra-pg-grid-2-col {
+    grid-template-columns: 1fr; /* Mobile/Tablet: 1 card per row */
+    margin-top: -40px;
+    gap: 30px;
+    margin-top: 10px;
+  }
+  .infra-pg-hero {
+    height: 45vh;
+  }
+  .infra-pg-img-box {
+    height: 220px;
+  }
+}
+    
